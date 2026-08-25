@@ -39,8 +39,8 @@ class _ReShareAppState extends State<ReShareApp> {
           theme: ThemeData(
             useMaterial3: true,
             colorScheme: ColorScheme.fromSeed(
-              seedColor: Colors.teal,
-              primary: Colors.teal,
+              seedColor: const Color(0xFF65B32E),
+              primary: const Color(0xFF65B32E),
               secondary: Colors.amber[800],
             ),
             scaffoldBackgroundColor: Colors.grey[50],

@@ -6,6 +6,7 @@ import '../../services/localization_service.dart';
 import '../../widgets/badge_chip.dart';
 import '../../widgets/language_selector_widget.dart';
 import '../admin/admin_dashboard_view.dart';
+import '../settings/language_selection_view.dart';
 
 class ProfileView extends StatelessWidget {
   final UserRepository userRepository;
@@ -152,10 +153,11 @@ class ProfileView extends StatelessWidget {
               child: Column(
                 children: [
                   ListTile(
-                    leading: const Icon(Icons.language, color: Colors.teal),
+                    leading: const Icon(Icons.language, color: Color(0xFF65B32E)),
                     title: const Text('Application Language'),
                     subtitle: Text('Current: ${loc.currentLanguage.displayName}'),
                     trailing: const LanguageSelectorWidget(),
+                    onTap: () => LanguageSelectionView.show(context),
                   ),
                   const Divider(height: 1),
                   ListTile(
